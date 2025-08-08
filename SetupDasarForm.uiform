@@ -1,0 +1,113 @@
+﻿{
+  "Metadata": {
+    "Id": "1ec698a4-9a24-45dd-9f87-6c3283bc6408",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "SetupDasarForm",
+    "Theme": "Default",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "tag": "h3",
+        "content": "Excel Data Setup",
+        "key": "label1",
+        "input": false,
+        "tableView": false,
+        "label": "Label",
+        "type": "label"
+      },
+      {
+        "label": "Nama Sheet",
+        "placeholder": "Masukkan nama sheet",
+        "tableView": true,
+        "key": "sheetName",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Nama Header Kolom data 'nama'",
+        "placeholder": "Masukkan nama kolom",
+        "tableView": true,
+        "key": "masukkanNamaKolomUntukDataNama",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Nama Header Kolom Data 'Email'",
+        "placeholder": "Masukkan nama kolom",
+        "tableView": true,
+        "key": "namaKolomDataEmail",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "tag": "h3",
+        "content": "Aplikasi Edit Sertifikat",
+        "key": "label2",
+        "input": false,
+        "tableView": false,
+        "label": "Label",
+        "type": "label"
+      },
+      {
+        "label": "Select Application :",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "values": [
+          {
+            "label": "Photoshop",
+            "value": "Photoshop",
+            "shortcut": ""
+          },
+          {
+            "label": "Power Point",
+            "value": "Power Point",
+            "shortcut": ""
+          }
+        ],
+        "key": "Aplikasi",
+        "type": "radio",
+        "input": true
+      },
+      {
+        "tag": "h3",
+        "content": "Email Setup",
+        "key": "label3",
+        "input": false,
+        "tableView": false,
+        "label": "Label",
+        "type": "label"
+      },
+      {
+        "label": "Subject Email",
+        "placeholder": "Masukkan email subject",
+        "tableView": true,
+        "key": "emailSubject",
+        "type": "textarea",
+        "input": true
+      },
+      {
+        "label": "Body Email",
+        "placeholder": "Masukkan body email",
+        "tableView": true,
+        "key": "bodyEmail",
+        "type": "textarea",
+        "input": true
+      },
+      {
+        "type": "button",
+        "label": "Submit",
+        "key": "submit",
+        "disableOnInvalid": true,
+        "input": true,
+        "tableView": false
+      }
+    ]
+  }
+}
